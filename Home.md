@@ -4,6 +4,7 @@ Welcome to the WordPress for Android wiki!
 
 - [[Coding Style]]
 - [[Pull Request Guidelines]]
+- [[Frequently Asked Questions]]
 
 Please see the sidebar for more topics. ➡️
 
