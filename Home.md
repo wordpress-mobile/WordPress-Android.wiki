@@ -1,3 +1,12 @@
 Welcome to the WordPress for Android wiki!
 
-Please see the sidebar for the topic that you're interested in. ➡️
+## Getting Started
+
+- [[Coding Style]]
+- [[Pull Request Guidelines]]
+
+Please see the sidebar for more topics. ➡️
+
+## Further Reading
+
+- [Handbook: Git Branching Guidelines](https://make.wordpress.org/mobile/handbook/general-guides/git-branching/)
