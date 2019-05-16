@@ -1,6 +1,6 @@
 Welcome to the WordPress for Android wiki!
 
-## Getting Started
+## Development Practices
 
 - [[Coding Style]] - guidelines and validation and auto-formatting tools
 - [[Pull Request Guidelines]] - branch naming and how to write good pull requests
