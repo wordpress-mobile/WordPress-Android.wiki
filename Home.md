@@ -11,3 +11,8 @@ Please see the sidebar for more topics. ➡️
 ## Further Reading
 
 - [Handbook: Git Branching Guidelines](https://make.wordpress.org/mobile/handbook/general-guides/git-branching/)
+
+## External Resources 
+
+- [WordPress Mobile Blog](http://make.wordpress.org/mobile)
+- [WordPress Mobile Handbook](http://make.wordpress.org/mobile/handbook/)
