@@ -2,9 +2,9 @@ Welcome to the WordPress for Android wiki!
 
 ## Getting Started
 
-- [[Coding Style]]
-- [[Pull Request Guidelines]]
-- [[Frequently Asked Questions]]
+- [[Coding Style]] - guidelines and validation and auto-formatting tools
+- [[Pull Request Guidelines]] - branch naming and how to write good pull requests
+- [[Subtree'd Library Projects]] - how to deal with subtree dependencies
 
 Please see the sidebar for more topics. ➡️
 
